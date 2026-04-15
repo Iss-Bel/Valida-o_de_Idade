@@ -1,0 +1,14 @@
+C:\Users\Aluno\Documents\Isabella🍓\Validacao_idade\obj\Debug\net10.0\Validacao_idade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno\Documents\Isabella🍓\Validacao_idade\obj\Debug\net10.0\Validacao_idade.AssemblyInfoInputs.cache
+C:\Users\Aluno\Documents\Isabella🍓\Validacao_idade\obj\Debug\net10.0\Validacao_idade.AssemblyInfo.cs
+C:\Users\Aluno\Documents\Isabella🍓\Validacao_idade\obj\Debug\net10.0\Validacao_idade.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\Documents\Isabella🍓\Validacao_idade\bin\Debug\net10.0\Validacao_idade.exe
+C:\Users\Aluno\Documents\Isabella🍓\Validacao_idade\bin\Debug\net10.0\Validacao_idade.deps.json
+C:\Users\Aluno\Documents\Isabella🍓\Validacao_idade\bin\Debug\net10.0\Validacao_idade.runtimeconfig.json
+C:\Users\Aluno\Documents\Isabella🍓\Validacao_idade\bin\Debug\net10.0\Validacao_idade.dll
+C:\Users\Aluno\Documents\Isabella🍓\Validacao_idade\bin\Debug\net10.0\Validacao_idade.pdb
+C:\Users\Aluno\Documents\Isabella🍓\Validacao_idade\obj\Debug\net10.0\Validacao_idade.dll
+C:\Users\Aluno\Documents\Isabella🍓\Validacao_idade\obj\Debug\net10.0\refint\Validacao_idade.dll
+C:\Users\Aluno\Documents\Isabella🍓\Validacao_idade\obj\Debug\net10.0\Validacao_idade.pdb
+C:\Users\Aluno\Documents\Isabella🍓\Validacao_idade\obj\Debug\net10.0\Validacao_idade.genruntimeconfig.cache
+C:\Users\Aluno\Documents\Isabella🍓\Validacao_idade\obj\Debug\net10.0\ref\Validacao_idade.dll
